@@ -1,0 +1,98 @@
+<script>
+
+
+    //Check if the season is Autumn, Winter, Spring or Summer. If the user input is: September, October or November, the season is Autumn. December, January or February, the season is Winter. March, April or May, the seaosn is Spring. June, July or August, the season is Summer.
+
+    var month = prompt('');
+
+    if (month == 'september' || month=='october' || month== 'november' ) {
+        console.log('Autumn')
+    } else if (month == 'december' || month =='january' || month =='february') {
+        console.log('Winter')
+    } else if (month == 'march' || month =='april' || month =='may') {
+        console.log('Spring')
+    } else if (month == 'june' || month =='july' || month =='august') {
+        console.log('Summer')
+    } else {
+        console.log('invalid')
+    }
+
+
+    //Quardent type identifier
+
+    var x = 2;
+    var y = -2;
+
+    if (x>0 && y>0) {
+        console.log('qua. 1')
+    } else if (x<0 && y>0) {
+        console.log('qua. 2')
+    } else if (x<0 && y<0) {
+        console.log('qua.3')
+    } else if (x>0 && y<0) {
+        console.log('qua. 4')
+    } else if (x==0 && y==0) {
+        console.log('main axis')
+    } else if (x!=0 && y==0) {
+        console.log('y-axis')
+    } else if (x==0 && y!=0) {
+        console.log('x-axis')
+    } else {
+        console.log('invalid data')
+    }
+
+
+    //Age and Membership Eligibility- Admitted to the club/ You need membership/Too young to enter
+
+    var age = 27;
+    var membership = true;
+
+    if (age >= 18) {
+        if (membership == true) {
+            console.log('admitted to club')
+        } else {
+            console.log('need membership')
+        }
+    } else {
+        console.log('too young')
+    }
+
+
+    //Student Grade and Attendence  Excellent- Eligible for prize / Good - Eligible for certificate
+
+    var att = 80;
+    var grade = 'good'
+
+    if (att >= 80) {
+        if (grade == 'excellent') {
+            console.log('Eligible for prize')
+        } else if (grade == 'good') {
+            console.log('eligible for certificate')
+        }
+    } else {
+        console.log('not eligible due to low attendence')
+    }
+
+
+    // Staff have the Access and check if staff have a key or not.
+
+    var staff = true;
+    var key = false;
+
+    if (staff == true) {
+        console.log('Access')
+        if (key == true) {
+            console.log('have key')
+        } else {
+            console.log('no key')
+        }
+    } else {
+        console.log('Access denied')
+    }
+    
+
+    
+
+    
+
+</script>

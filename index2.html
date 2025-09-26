@@ -1,0 +1,120 @@
+<script>
+
+    // Create a program that determines if a CIBIL score is excellent, good, average, or poor based on the ranges.
+
+    var score = 45;
+
+    if (score>=80 && score<=100) {
+        console.log('Excellent')
+    }
+    else if (score>=60 && score<80) {
+        console.log('Good')
+    }
+    else if (score>=40 && score <60) {
+        console.log('Average')
+    }
+    else {
+        console.log('Poor')
+    }
+
+
+    // Classify weight as underweight, normal weight, or overweight.
+
+    var weight = 13;
+
+    if (weight <= 18.5) {
+        console.log('Underweight')
+    }
+    else if (weight>=18.5 && weight<=24.9) {
+        console.log('Normal')
+    }
+    else if (weight>=25 && weight<=29.9) {
+        console.log('Overweight')
+    }
+
+
+    // Calculate a person's age in days.
+
+    var age = 10;
+
+    console.log(age*12*365 + " days")
+
+
+    // Determines the largest among three numbers.
+
+    var a = 10;
+    var b = 15;
+    var c = 9;
+
+    if (a>b && a>c) {
+        console.log('a is tge largest number')
+    }
+    else if (b>a && b>c) {
+        console.log('b is the largest number')
+    }
+    else if (c>a && c>b) {
+        console.log('c is the margest number')
+    }
+
+
+    // Determines the smallest number among three numbers.
+
+    var x = 10;
+    var y = 12;
+    var z = 8;
+
+    if (x<y && x<z) {
+        console.log('x is smallest number')
+    }
+    else if (y<x && y<z) {
+        console.log('y is smallest number')
+    }
+    else if (z<x && z<y) {
+        console.log('z is smallest number')
+    }
+
+
+    // Classifies a person into age groups: infant(0-2), toddler(3-5), child(6-12), teenager(13-17), adult(18+).
+
+    var p = 15;
+
+    if (p>0 && p<=2) {
+        console.log('Infant')
+    }
+    else if (p>=3 && p<=5) {
+        console.log('Toddler')
+    }
+    else if (p>=6 && p<=12) {
+        console.log('Child')
+    }
+    else if (p>=13 && p<=17) {
+        console.log('Teenager')
+    }
+    else if (p>18) {
+        console.log('Adult')
+    }
+
+
+    // Write a program to calculate the electricity bill based on the number of units consumed. Use the following conditions for the tariff rates:
+    //   --> for the first 100 units: Rs. 3 per unit
+    // --> for the next 200 units: Rs. 5 per unit
+    // --> for units above 300: Rs. 10 per unit
+    // --> fixed surcharge Rs. 50 added to the total bill.
+
+
+    var unit = 150;
+
+    if (unit<=100) {
+        console.log('Total bill = ' + (unit*3 + 50))
+    }
+    else if (unit>100 && unit<=300) {
+        console.log('Total bill = ' + (unit*5 + 50))
+    }
+    else if (unit>300){
+        console.log('Total bill = ' + (unit*10 + 50))
+    }
+
+   
+
+    
+</script>

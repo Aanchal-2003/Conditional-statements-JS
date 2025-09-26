@@ -1,0 +1,102 @@
+<script>
+
+    // Validate a password based on its length and classify it as weak, or strong.
+    // password length > 7 --> strong otherwise weak
+
+    var password = prompt('pass')
+
+    if (password.length > 7) {
+        console.log('Strong')
+    } else {
+        console.log('Weak')
+    }
+
+
+    // Calculate simple interest, and apply a discount for short term loans (less than 1 year).
+    // discount of 5%
+
+    var p = 1000;
+    var r = 10;
+    var t = 10;
+    var tinYear = t/12;
+
+    var SI = (p*r*tinYear)/100;
+
+    if (tinYear < 1) {
+        discount = SI*(5/100)
+        SI = SI - discount
+    }
+
+    console.log(SI + p)
+
+
+    // Determine a student's grade based on their score: A(90-100%), B(80-89%), C(70-79%), D(60-69%), E(below 60%).
+
+    var hindi = 90;
+    var english = 68;
+    var maths = 50;
+    var chemistry = 73;
+    var physics = 54;
+
+    var per = (hindi + english + maths + chemistry + physics)/5;
+
+    if (per>= 90 && per <=100) {
+        console.log('Grade A')
+    } else if (per>=80 && per<=89) {
+        console.log('Grade B')
+    } else if (per>=70 && per<= 79) {
+        console.log('Grade C')
+    } else if (per>=60 && per <=69) {
+        console.log('Grade D')
+    } else {
+        console.log('Grade E')
+    }
+
+
+    // Write a function that returns true if a number is even and false if it's odd, using the modulo operator. 
+
+    var num = 6;
+
+    if(num % 2 == 0) {
+        console.log('Even number')
+    } else {
+        console.log('Odd number')
+    }
+
+
+    //Write a program that calculates a discount based on a purchase amount: 20% discount for purchases $100 or more, 10% for purchases $50 or more, and 0% otherwise.
+
+    var amt = 150;
+
+    if (amt >=100 ) {
+        discount = amt * (20/100)
+        amt -= discount
+    } else if (amt >= 50 && amt<100) {
+        discount= amt*(10/100) 
+        amt -= discount
+    } else {
+        amt 
+    }
+
+    console.log(amt)
+
+
+    // Create a function to calculate ticket prices based on age: $5 for under 12, $10 for under 18, $20 for under 60, and $15 for over 60. 
+
+    var age = 13;
+
+
+    if (age<12) {
+        console.log('ticket price is $5')
+    } else if (age<18) {
+        console.log('ticket price is $10')
+    } else if (age <60) {
+        console.log('ticket price is $20' )
+    } else if (age>60) {
+        console.log('ticket price is $15')
+    } else {
+        console.log('invalid data')
+    }
+    
+
+</script>
